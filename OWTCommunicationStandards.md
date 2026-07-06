@@ -1,0 +1,79 @@
+I actually think that’s one of the strongest parts of your design. It makes the protocol very easy to reason about.
+
+I’d describe it like this:
+
+⸻
+
+Communication Categories
+
+The protocol defines four message categories:
+
+Type	Direction	Requires Reply	Purpose
+Status	Bidirectional	No	Continuous state synchronization
+Events	Bidirectional (either side may generate)	No	Asynchronous notifications
+Commands	Bidirectional	Yes	Request an action
+CommandResult	Bidirectional	No (it’s the reply)	Final result of a command
+
+The key rule is:
+
+Only Commands require a response.
+
+Every command must eventually receive exactly one CommandResult message carrying the same CommandID.
+
+For example:
+
+App
+ ── Command(ID=42) ─────────────► Firmware
+                   ...processing...
+App
+ ◄── CommandResult(ID=42,
+                     Success=true,
+                     Message="Motor Started")
+
+or
+
+Firmware
+ ── Command(ID=108) ───────────► App
+                ...processing...
+Firmware
+ ◄── CommandResult(ID=108,
+                     Success=false,
+                     Message="File Not Found")
+
+Notice that the protocol is completely symmetric. The firmware can command the app just as easily as the app commands the firmware. Neither side is “master” at the protocol level. That’s a nice property because it keeps the communication layer generic instead of baking in assumptions.
+
+⸻
+
+Important Rule
+
+A CommandResult never starts a new action.
+
+It is always the terminal response to a previously issued Command.
+
+Therefore:
+
+Command
+    ↓
+CommandResult
+
+is a one-to-one relationship.
+
+⸻
+
+Everything Else Is Fire-and-Forget
+
+Status and Events are intentionally different.
+
+Status
+
+* Periodic
+* Latest value wins
+* No acknowledgement
+* Missing one packet isn’t important because another is coming shortly.
+
+Event
+
+* Happens once
+* Announces something important
+* No acknowledgement at the protocol level
+* If reliability is required, the transport (TCP, WebSocket, BLE notification with indication, etc.) provides it, rather than inventing another ACK mechanism.
