@@ -8,7 +8,7 @@ It features 2 main characteristics:
   
 - Semi-professional. This windtunnel could reach about 60 km/h, which amazing pressure, and other aerodynamic characteristics. If you are someone who does not have the access to super expensive windtunnels, but don't want to be limited by those small fish tank (or vase if you'd like), that could see the smoke only, this is the right place for you.
 
-Project OpenWindTunnel is owned by ThomasB. Softwares might be issued by LinecoFlow LLC to assist accessibilities. All files, softwares are licensed under AGPL license. Learn more in the LICENSE file.
+Project OpenWindTunnel is owned by ThomasB. Softwares might be issued by LinecoFlow LLC only to assist accessibilities. All files, softwares are licensed under AGPL-3.0 license. Learn more in the LICENSE file.
 
 ## Access Files
 
