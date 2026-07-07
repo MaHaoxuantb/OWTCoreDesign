@@ -1,6 +1,6 @@
 # OpenWindTunnel
 
-Project OpenWindTunnel (OWT) is an open-source engineeringt platform for aerodynamic engineering.
+Project OpenWindTunnel (OWT) is an open-source engineering platform for aerodynamic engineering.
 
 It features 2 main characteristics: 
 
