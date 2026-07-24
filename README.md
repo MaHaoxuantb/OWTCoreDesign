@@ -14,13 +14,13 @@ Project OpenWindTunnel is owned by ThomasB. Softwares might be issued by LinecoF
 
 Have a look at the whole project:
 
-- [OWT Model Files](https://github.com/LinecoFlow/OWTModelFiles)
+- [OWT Model Files](https://github.com/mahaoxuantb/OWTModelFiles)
 
-- [OWT Firmware](https://github.com/LinecoFlow/OWTFirmware)
+- [OWT Firmware](https://github.com/mahaoxuantb/OWTFirmware)
 
-- [OWT Backend](https://github.com/LinecoFlow/OWTBackend)
+- [OWT Backend](https://github.com/mahaoxuantb/OWTBackend)
 
-- [OWT UI (APP)](https://github.com/LinecoFlow/OWTApp)
+- [OWT UI (APP)](https://github.com/mahaoxuantb/OWTApp)
 
 (Some of these might not currently fully opensource right now, due to development. They'll be soon.)
 
