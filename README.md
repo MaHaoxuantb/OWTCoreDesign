@@ -1,5 +1,7 @@
 # OpenWindTunnel
 
+<img src="OWTSymbol.png" alt="OpenWindTunnel airfoil flow logo" width="160">
+
 Project OpenWindTunnel (OWT) is an open-source engineering platform for aerodynamic engineering.
 
 It features 2 main characteristics: 
